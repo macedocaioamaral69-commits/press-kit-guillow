@@ -249,8 +249,6 @@ a{color:inherit}
 .socials a.mail svg{width:27px;height:27px}
 .socials a{user-select:none;-webkit-user-select:none}
 .socials a:active{background:linear-gradient(160deg,rgba(244,241,250,.2),rgba(139,92,246,.16) 55%,rgba(3,2,10,.28))}
-.scroll-hint{position:absolute;z-index:3;left:20px;bottom:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl}
-@media(max-width:640px){.scroll-hint{display:none}}
 
 /* BOTÃO FLUTUANTE DE WHATSAPP — acompanha a rolagem no canto direito.
    Acabamento dark opium (preto/violeta, borda prateada) com o verde vivo
@@ -446,12 +444,12 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .set-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,48px)}
 .set-card{position:relative;border:0;border-radius:0;overflow:visible;background:transparent;box-shadow:none}
 .set-card.is-active .set-name{text-shadow:0 0 22px rgba(255,85,0,.45)}
-.set-cover{position:relative;aspect-ratio:16/10;background:transparent}
+.set-cover{position:relative;aspect-ratio:16/10;background:transparent;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 72%,rgba(0,0,0,.55) 88%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 72%,rgba(0,0,0,.55) 88%,transparent 100%)}
 .set-cover img{width:100%;height:100%;object-fit:cover;filter:contrast(1.14) saturate(1.12);transition:transform .6s cubic-bezier(.2,.7,.2,1);
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%),linear-gradient(180deg,transparent 0,#000 7%,#000 76%,transparent 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%),linear-gradient(180deg,transparent 0,#000 7%,#000 76%,transparent 100%);
-  mask-composite:intersect}
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .set-card:hover .set-cover img{transform:scale(1.03)}
 .set-eq{position:absolute;z-index:2;left:18px;bottom:15%;display:flex;align-items:flex-end;gap:3px;height:22px;opacity:0;transition:opacity .25s}
 .set-eq i{display:block;width:3px;height:30%;background:#ff5500;border-radius:2px}
@@ -780,7 +778,6 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
       </div>
     </div>
   </div>
-  <div class="scroll-hint" data-i18n="scrollHint">Role para conhecer</div>
 </header>
 
 <section class="agenda" id="agenda" data-i18n-aria="agendaAria" aria-label="Next Dates">
@@ -2033,7 +2030,7 @@ var reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 (function(){
   var DICT={
     pt:{
-      scrollHint:'Role para conhecer',socialsAria:'Redes sociais e contato',
+      socialsAria:'Redes sociais e contato',
       igAria:'Instagram do Guillow',scAria:'SoundCloud do Guillow',waAria:'WhatsApp para bookings',
       mailAria:'Enviar e-mail para bookings: lacmusicoficial@gmail.com',
       agendaAria:'Next Dates',nextDates:'Next dates',seeYou:'See you on the dancefloor',
@@ -2058,7 +2055,7 @@ var reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       pastNote:' (data já realizada)',play:'Tocar',pause:'Pausar',progress:'Progresso de',goPhoto:'Ir para a foto',of:'de'
     },
     en:{
-      scrollHint:'Scroll to explore',socialsAria:'Socials and contact',
+      socialsAria:'Socials and contact',
       igAria:'Guillow on Instagram',scAria:'Guillow on SoundCloud',waAria:'WhatsApp for bookings',
       mailAria:'Email for bookings: lacmusicoficial@gmail.com',
       agendaAria:'Next Dates',nextDates:'Next dates',seeYou:'See you on the dancefloor',
@@ -2083,7 +2080,7 @@ var reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       pastNote:' (past date)',play:'Play',pause:'Pause',progress:'Progress of',goPhoto:'Go to photo',of:'of'
     },
     es:{
-      scrollHint:'Desliza para conocerlo',socialsAria:'Redes sociales y contacto',
+      socialsAria:'Redes sociales y contacto',
       igAria:'Instagram de Guillow',scAria:'SoundCloud de Guillow',waAria:'WhatsApp para bookings',
       mailAria:'Enviar e-mail para bookings: lacmusicoficial@gmail.com',
       agendaAria:'Próximas fechas',nextDates:'Próximas fechas',seeYou:'Nos vemos en la pista',
