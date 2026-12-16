@@ -402,11 +402,11 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .audio-tab:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .audio-tab[aria-selected="true"][data-slide="0"]{background:#ff5500;border-color:#ff5500;color:#140600}
 .audio-tab[aria-selected="true"][data-slide="1"]{background:#1db954;border-color:#1db954;color:#03140a}
-.carousel{position:relative;overflow:hidden}
+.carousel{--car-bleed:min(30px,calc((100vw - min(1180px,100vw - 40px))/2));position:relative;overflow:hidden;margin-inline:calc(var(--car-bleed)*-1)}
 .audio-tabs:not([hidden])+.carousel{margin-top:18px}
 .carousel-track{display:flex;transition:transform .55s cubic-bezier(.22,.9,.24,1);will-change:transform}
 .carousel-track.dragging{transition:none}
-.slide{min-width:100%;padding:4px 2px 8px}
+.slide{min-width:100%;padding:4px calc(var(--car-bleed) + 2px) 8px}
 .player{border:1px solid rgba(201,201,214,.32);border-radius:32px;overflow:hidden;background:#050208;padding:12px}
 .player-head{display:flex;align-items:center;gap:14px;padding:6px 6px 14px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .carousel-ready .player-head{cursor:grab}
@@ -515,7 +515,7 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .car-dot[data-slide="0"][aria-current="true"]{background-image:linear-gradient(#ff5500,#ff5500);filter:drop-shadow(0 0 6px rgba(255,85,0,.7))}
 .car-dot[data-slide="1"][aria-current="true"]{background-image:linear-gradient(#1db954,#1db954);filter:drop-shadow(0 0 6px rgba(29,185,84,.7))}
 .car-hint{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-align:center}
-@media(max-width:640px){.car-hint{display:none}.player iframe:not(.sc-widget-frame){height:430px}.audio-tab{flex:1;justify-content:center;padding:12px 10px}.slide{padding:4px 0 6px}.player{border-radius:26px;padding:10px}.player.sc{border-radius:0;padding:0}.player iframe:not(.sc-widget-frame){border-radius:18px}}
+@media(max-width:640px){.car-hint{display:none}.player iframe:not(.sc-widget-frame){height:430px}.audio-tab{flex:1;justify-content:center;padding:12px 10px}.slide{padding:4px calc(var(--car-bleed) + 2px) 6px}.player{border-radius:26px;padding:10px}.player.sc{border-radius:0;padding:0}.player iframe:not(.sc-widget-frame){border-radius:18px}}
 
 /* NA PISTA dentro do Press Kit — vídeos dele tocando em preview sem som
    e em loop, só quando visíveis na galeria. Grade limpa: nenhum botão
