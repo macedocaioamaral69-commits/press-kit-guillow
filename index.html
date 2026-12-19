@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-
-
 <title>Guillow — Press Kit</title>
 <meta name="description" content="Press kit oficial do Guillow: release, próximas datas, sets, fotos e vídeos em alta para divulgação e bookings.">
 <meta name="theme-color" content="#030204">
@@ -755,8 +753,8 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
    no fundo contínuo, como antes.
    ============================================================ */
 
-/* RELEASE — bandeiras retas no quadrado cortado; fio fino sobre o
-   texto com o trecho vermelho curto, igual à base dos ícones */
+/* RELEASE — bandeiras retas no quadrado cortado; fio fino roxo
+   inteiro sobre o texto, sem trecho vermelho */
 .bio-lang{padding-right:0;margin-bottom:22px}
 .lang-btn{position:relative;width:52px;height:38px;min-height:38px;border:0;border-radius:0;background:var(--tile);clip-path:var(--cut-sm);opacity:.5;box-shadow:none;transform:none}
 .lang-btn::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px var(--wire),inset 0 -2px 0 rgba(255,30,45,.35)}
@@ -766,7 +764,7 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .lang-btn.is-active{opacity:1;box-shadow:none}
 .lang-btn.is-active::before{box-shadow:inset 0 0 0 1px var(--wire-strong),inset 0 -2px 0 var(--red)}
 .bio{position:relative;padding-top:26px}
-.bio::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--red) 0 44px,var(--wire) 44px,rgba(167,139,250,.08) 100%)}
+.bio::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--wire) 0%,rgba(167,139,250,.08) 100%)}
 .bio .name{box-shadow:inset 0 -2px 0 rgba(255,30,45,.55)}
 
 /* SOUNDCLOUD — mesma luz violeta/vermelha do resto da página */
@@ -833,15 +831,15 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .end-dot{background:linear-gradient(rgba(167,139,250,.32),rgba(167,139,250,.32)) center/34px 3px no-repeat}
 .end-dot[aria-current="true"]{background-image:linear-gradient(var(--violet-2),var(--violet-2));background-size:52px 3px;filter:none}
 
-/* FOTOS DA FRENTE — canto cortado, fio violeta, fio vermelho na base */
+/* FOTOS DA FRENTE — só o canto cortado, sem fio vermelho na base */
 .front-photos figure{border:0;border-radius:0;clip-path:var(--cut-lg);box-shadow:none}
 .front-photos figure::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px var(--wire),inset 0 -2px 0 var(--red)}
 .front-photos figure[data-pos="0"],.front-photos figure[data-pos="1"]{box-shadow:none}
 
-/* BOOKINGS + PRESS KIT — cards de canto cortado, fio violeta,
-   fio vermelho na base; botões no mesmo quadrado dos ícones */
+/* BOOKINGS + PRESS KIT — cards de canto cortado e fio violeta,
+   sem linha vermelha na base do enquadramento gigante; botões no
+   mesmo quadrado dos ícones */
 .pk-card,.bookings-card{border:0;border-radius:0;clip-path:var(--cut-lg);box-shadow:inset 0 0 0 1px var(--wire)}
-.pk-card::before,.bookings-card::before{content:"";position:absolute;left:26px;right:26px;bottom:0;height:2px;z-index:3;background:var(--red);opacity:.9;pointer-events:none}
 .pk-rule,.bk-rule{border-top:1px dashed rgba(167,139,250,.35)}
 .bk-stamp{border:0;border-radius:0;background:var(--tile);clip-path:var(--cut-sm);box-shadow:inset 0 0 0 1px rgba(255,30,45,.65),inset 0 -2px 0 var(--red);transform:none;color:#ff5a66}
 .pk-btn{position:relative;border-radius:0;background:#f4f1fa;clip-path:var(--cut-md);box-shadow:inset 0 -2px 0 var(--red)}
@@ -872,11 +870,17 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
 .lang-btn:hover,.lang-btn.is-active,.audio-tab:hover,.player.sc a.ph-icon:hover,.set-play:hover,.audio-link:hover,.car-btn:hover,.contact-btn:hover,.back-btn:hover,.g-btn:hover{filter:drop-shadow(1px 0 0 var(--wire-strong)) drop-shadow(-1px 0 0 var(--wire-strong)) drop-shadow(0 1px 0 var(--wire-strong)) drop-shadow(0 -1px 0 var(--wire-strong))}
 .bk-stamp{filter:drop-shadow(1px 0 0 rgba(255,30,45,.65)) drop-shadow(-1px 0 0 rgba(255,30,45,.65)) drop-shadow(0 1px 0 rgba(255,30,45,.65)) drop-shadow(0 -1px 0 rgba(255,30,45,.65))}
 .pk-card,.bookings-card{filter:drop-shadow(1px 0 0 var(--wire)) drop-shadow(-1px 0 0 var(--wire)) drop-shadow(0 1px 0 var(--wire)) drop-shadow(0 -1px 0 var(--wire))}
-/* nas fotos o fio reto brigava com a diagonal: fica só o fio
-   vermelho da base, a borda da foto se define sozinha */
-.set-cover::after,.front-photos figure::after,.gallery figure::after,.video-card::after{box-shadow:inset 0 -2px 0 var(--red)}
-.lang-btn::before{box-shadow:inset 0 -2px 0 rgba(255,30,45,.35)}
-.lang-btn.is-active::before{box-shadow:inset 0 -2px 0 var(--red)}
+/* nas fotos o fio reto brigava com a diagonal e o fio vermelho
+   da base saiu a pedido: foto limpa, só o canto cortado do
+   formato. Capa de set e vídeo mantêm o fio vermelho. */
+.set-cover::after,.video-card::after{box-shadow:inset 0 -2px 0 var(--red)}
+.front-photos figure::after,.gallery figure::after{box-shadow:none}
+/* nas bandeiras também: sem risca vermelha na base, só o formato
+   de canto cortado com o fio violeta */
+.lang-btn::before,.lang-btn.is-active::before{box-shadow:none}
+/* no botão Acessar press kit também: sem linha vermelha na base,
+   só o botão branco de canto cortado */
+.pk-btn,.pk-btn:hover{box-shadow:none}
 .audio-tab,.player.sc .ph-icon,.set-play,.car-btn{box-shadow:none}
 .audio-link,.contact-btn,.back-btn,.g-btn{box-shadow:inset 0 -2px 0 var(--red)}
 .audio-link:hover,.contact-btn.wa:hover,.contact-btn.mail:hover,.back-btn:hover,.g-btn:hover{box-shadow:inset 0 -2px 0 var(--red)}
@@ -914,6 +918,93 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
   .lang-btn{width:50px;height:37px}
 }
 
+/* ============================================================
+   ACABAMENTO — conferência fina da harmonia: nenhuma peça fora
+   da grade, nenhum fio desencontrado do recorte.
+   1) O slide do áudio tinha +2px de respiro e os respiros
+      internos (cabeçalho, corpo do set, progresso) empilhavam
+      mais 2–5px: a seção inteira ficava fora da margem das
+      outras e cada linha começava num x diferente. Agora ícone,
+      capa, nome, tempo e link nascem na mesma margem do release,
+      das fotos e dos cards — e play, onda e barra terminam na
+      mesma margem direita da capa.
+   2) O ícone do SoundCloud é recorte pequeno (11px) mas o miolo
+      usava o recorte de 15px das peças médias: sobrava uma cunha
+      violeta grossa nas diagonais. Miolo no recorte certo (10px),
+      igual ao carimbo e aos botões da galeria. O mesmo vale pro
+      ícone do Spotify e pro equalizador do set tocando.
+   3) Os ícones do topo (e o WhatsApp flutuante) ainda eram da
+      versão antiga: fio só nas retas, diagonal pelada. Ganham o
+      mesmo fio de verdade das peças novas — peça violeta, miolo
+      escuro 1px pra dentro seguindo a diagonal, fio vermelho na
+      base começando no pé do recorte.
+   4) O tempo do set sumia no pico do brilho violeta atrás do
+      progresso (o primeiro dígito lavava no fundo). Tempo um
+      tom acima e sombra curta escura: legível sem mudar a cor
+      da identidade.
+   ============================================================ */
+.slide{padding-left:var(--car-bleed);padding-right:var(--car-bleed)}
+.player.sc .player-head{padding-left:0;padding-right:0}
+.set-body{padding-left:0;padding-right:0}
+.set-progress{padding-left:0}
+.set-time{padding-left:0;color:#ddd2f7;text-shadow:0 0 6px rgba(3,2,10,.9),0 1px 3px rgba(3,2,10,.9)}
+.set-time b{color:#f0eaff}
+.player.sc .ph-icon::before,.player.sp .ph-icon::before,.set-eq::before{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.player.sp .ph-icon{background:rgba(29,185,84,.55);box-shadow:none}
+.player.sp .ph-icon::before{content:"";position:absolute;inset:1px;z-index:-1;background:#02140a}
+.set-eq{background:var(--wire);box-shadow:none}
+.set-eq::before{content:"";position:absolute;inset:1px;z-index:-1;background:#0d0618}
+.socials a{background:var(--wire);box-shadow:none}
+.socials a::before{content:"";position:absolute;inset:1px;z-index:-1;background:#0d0618;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.socials a:hover{background:var(--wire-strong);box-shadow:none}
+.socials a:hover::before{background:#1c0f36}
+.wa-float{background:var(--wire);box-shadow:none}
+.wa-float::before{left:1px;right:1px;bottom:1px;height:auto;inset:1px;z-index:-1;background:#0d0618;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));box-shadow:inset 0 -2px 0 var(--red);opacity:1}
+.wa-float.is-visible:hover{background:var(--wire-strong);box-shadow:none}
+.wa-float.is-visible:hover::before{background:#1c0f36}
+/* miolo sólido dispensa o blur de fundo: ele não aparece atrás
+   do escuro fechado, só custava composição */
+.socials a,.wa-float,.player.sc .ph-icon,.set-eq,.set-play,.back-btn{backdrop-filter:none;-webkit-backdrop-filter:none}
+.set-progress{position:relative;z-index:2}
+/* com um slide só visível o trilho não precisa de camada própria;
+   a camada permanente comia o início do texto do tempo na pintura */
+.carousel-track{will-change:auto}
+.t-now{display:inline-block}
+/* o recorte de canto é do card do Spotify; no SoundCloud, que
+   flutua sem caixa, ele cortava o canto inferior esquerdo do
+   player inteiro — exatamente onde mora o tempo do primeiro set */
+.player.sc{clip-path:none;box-shadow:none}
+
+/* ============================================================
+   LINHA VERMELHA — UM TAMANHO SÓ. As peças que ficaram com o
+   fio vermelho na base (ícones do topo, WhatsApp flutuante,
+   ícone e play do SoundCloud, capas dos sets, vídeos, link do
+   áudio, botões de contato, voltar, botões da galeria, carimbo
+   OPEN DATES, aba selecionada e toast) tinham o fio de jeitos
+   diferentes: trecho curto centrado nos ícones, ponta a ponta
+   nos botões largos e nas capas, e no WhatsApp flutuante ele
+   corria a base inteira, encostando nos cantos — destoava dos
+   ícones do topo. Agora é a mesma assinatura em todas: um
+   segmento de 28×2px, centrado na base, na mesma opacidade —
+   exatamente o fio dos ícones do topo, que é a referência.
+   O WhatsApp flutuante vira a mesma peça do topo (50×50, glifo
+   de 24px): o pontinho verde e o segmento moram no mesmo
+   ::after, em camadas de fundo, pra geometria ficar idêntica.
+   ============================================================ */
+.audio-link,.contact-btn,.back-btn,.g-btn,.bk-stamp,.toast,
+.audio-link:hover,.contact-btn.wa:hover,.contact-btn.mail:hover,.back-btn:hover,.g-btn:hover,
+.audio-tab[aria-selected="true"][data-slide="0"],.audio-tab[aria-selected="true"][data-slide="1"]{box-shadow:none}
+.socials a::after,.player.sc .ph-icon::after,.set-play::after,
+.set-cover::after,.video-card::after,
+.audio-link::after,.contact-btn::after,.back-btn::after,.g-btn::after,
+.bk-stamp::after,.toast::after,
+.audio-tab[aria-selected="true"]::after{content:"";position:absolute;left:50%;right:auto;top:auto;bottom:0;width:28px;height:2px;transform:translateX(-50%);background:var(--red);opacity:.9;box-shadow:none;pointer-events:none;z-index:1}
+.audio-tab[aria-selected="true"][data-slide="1"]::after{background:#1db954}
+.wa-float{width:50px;height:50px}
+.wa-float svg{width:24px;height:24px}
+.wa-float::before{box-shadow:none}
+.wa-float::after{left:0;right:0;top:0;bottom:0;width:auto;height:auto;border-radius:0;box-shadow:none;z-index:2;pointer-events:none;background:radial-gradient(circle at calc(100% - 9.5px) 9.5px,#25d366 4.5px,rgba(37,211,102,.45) 5.5px,transparent 9px),linear-gradient(rgba(255,30,45,.9),rgba(255,30,45,.9)) center bottom/28px 2px no-repeat}
+
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -923,7 +1014,10 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
   .logo-flame{opacity:.55;transform:translate(-50%,-50%)}
 }
 </style>
-<link rel="icon" type="image/png" sizes="512x512" href="favicon-v3.png"><link rel="icon" type="image/x-icon" href="favicon-v3.ico"><link rel="apple-touch-icon" href="apple-touch-icon-v3.png"></head>
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-v3.png">
+<link rel="icon" type="image/x-icon" href="favicon-v3.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
+</head>
 <body>
 <div class="page-bg" aria-hidden="true"><i class="bg-a"></i><i class="bg-b"></i><i class="bg-c"></i></div>
 
@@ -1088,7 +1182,6 @@ h2.glitching::after{animation:title-glitch-b var(--glitch-dur,.5s) steps(2,end) 
               </article>
             </div>
           </div>
-          <a class="audio-link sc" href="https://soundcloud.com/guillowaiff" target="_blank" rel="noopener">soundcloud.com/guillowaiff ↗</a>
         </div>
         <div class="slide" role="tabpanel" data-i18n-aria="spSlideAria" aria-label="Playlist no Spotify" data-spotify-pending hidden>
           <div class="player sp">
